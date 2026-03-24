@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comandinhos Game</title>
+    <link rel="stylesheet" href="css/messages.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/header.css">
+    <link rel="stylesheet" href="./css/game-status.css">
+    <link rel="stylesheet" href="./css/instructions.css">
+    <link rel="stylesheet" href="./css/board.css">
+    <link rel="stylesheet" href="./css/directions.css">
+    <link rel="stylesheet" href="./css/commands.css">
+    <link rel="stylesheet" href="./css/player.css">
+    <link rel="stylesheet" href="./css/objective.css">
+
+</head>
+
+<body>    
+    <div class="container">
+        
+        <div id="end-game"></div>
+        <div class="top">
+            <div class="header">
+                <button class="fs-button" onclick="fullScreen()"></button>
+                
+            </div>
+            <div class="game-status">
+                
+                <div class="score" id="score">
+                    <div class="nostar" id="1"></div>
+                    <div class="nostar" id="2"></div>
+                    <div class="nostar" id="3"></div>
+                    <div class="nostar" id="4"></div>
+                    <div class="nostar" id="5"></div>
+                </div>
+                <div class="lives" id="lives">
+                </div>
+            </div>
+            <div class="instructions-container">
+                <div class="instructions">
+                    GUIE O ROBÔ ATÉ <strong>
+                        <p id="objective-txt"></p>
+                    </strong>
+                </div>
+            </div>
+        </div>
+        <div class="mid">
+            <div class="message" id="message"></div>
+            <div class="board" id="board">
+
+            </div>
+        </div>
+        <div class="bot">
+            <div class="directions" id="directions">
+                <div>
+                    <button class="dir-button" id="front" onclick="addCmd(this)"></button>
+                </div>
+                <div>
+                    <button class="dir-button" id="left" onclick="addCmd(this)"></button>
+                    <button class="go-button" id="go"></button>
+                    <button class="dir-button" id="right" onclick="addCmd(this)"></button>
+                </div>
+                <div>
+                    <button class="dir-button" id="back" onclick="addCmd(this)"></button>
+                </div>
+            </div>
+            <div class="commands-container" id="commands">
+                <div class="commands">
+                    <div class="cmd-list" id="cmd-list"></div>
+                    <p>Clique no comando para removê-lo da lista</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script type="module" src="./script/main.js"></script>
+    <script src="./script/controller.js"></script>
+</body>
+
+</html>

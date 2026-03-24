@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Creator: CorelDRAW X6 -->
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="14.7909mm" height="14.7908mm" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="0 0 585 585"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+ <defs>
+  <style type="text/css">
+   <![CDATA[
+    .str0 {stroke:#31A1FF;stroke-width:24.9354;stroke-linecap:round;stroke-linejoin:round}
+    .fil2 {fill:none}
+    .fil0 {fill:#007CE6}
+    .fil3 {fill:white}
+    .fil1 {fill:url(#id0)}
+   ]]>
+  </style>
+  <linearGradient id="id0" gradientUnits="userSpaceOnUse" x1="292.575" y1="402.531" x2="292.575" y2="141.427">
+   <stop offset="0" style="stop-color:#008AFF"/>
+   <stop offset="0.458824" style="stop-color:#0075D9"/>
+   <stop offset="1" style="stop-color:#007CE6"/>
+  </linearGradient>
+ </defs>
+ <g id="Camada_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <g id="_1091675584">
+   <circle class="fil0" cx="293" cy="293" r="293"/>
+   <ellipse class="fil1" cx="293" cy="272" rx="293" ry="272"/>
+   <g>
+    <path class="fil2 str0" d="M191 240c2,-4 24,-12 28,-14 38,-14 77,-19 119,-19 -2,-4 -20,-21 -26,-27 -16,-17 -8,-25 4,-37 4,-4 24,-25 28,-27 17,-8 30,11 37,18l98 98c6,5 11,9 9,21 -2,13 -95,100 -110,116 -7,7 -18,22 -35,13 -6,-3 -23,-22 -29,-28 -15,-15 -12,-25 1,-38 9,-9 20,-19 27,-28 -39,-2 -90,7 -124,29 -6,4 -7,6 -12,10 -12,14 -16,14 -24,38 -5,17 -3,44 -7,54 -6,16 -33,12 -50,12 -28,0 -30,-8 -29,-35 3,-59 26,-109 72,-142 7,-5 13,-10 22,-13z"/>
+    <path id="1" class="fil3" d="M191 240c2,-4 24,-12 28,-14 38,-14 77,-19 119,-19 -2,-4 -20,-21 -26,-27 -16,-17 -8,-25 4,-37 4,-4 24,-25 28,-27 17,-8 30,11 37,18l98 98c6,5 11,9 9,21 -2,13 -95,100 -110,116 -7,7 -18,22 -35,13 -6,-3 -23,-22 -29,-28 -15,-15 -12,-25 1,-38 9,-9 20,-19 27,-28 -39,-2 -90,7 -124,29 -6,4 -7,6 -12,10 -12,14 -16,14 -24,38 -5,17 -3,44 -7,54 -6,16 -33,12 -50,12 -28,0 -30,-8 -29,-35 3,-59 26,-109 72,-142 7,-5 13,-10 22,-13z"/>
+   </g>
+  </g>
+ </g>
+</svg>

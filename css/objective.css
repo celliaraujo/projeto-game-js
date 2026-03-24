@@ -1,0 +1,8 @@
+.obj{
+    height: 20%;
+    width: 20%;
+    position: absolute;
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+}

@@ -1,0 +1,111 @@
+.directions{
+    width: 50%;
+    height: 90%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.directions div{
+    width: 100%;
+    height: 33%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap: 5%;
+}
+
+.dir-button{
+    --size: 12vw;
+    width: var(--size);
+    height: var(--size);
+    border-radius: 50%;
+    background: none;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    
+}
+
+.go-button{
+    --size: 11vw;
+    width: var(--size);
+    height: var(--size);
+    border-radius: 50%;
+    background: none;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+#front{
+    background-image: url(../img/moves/foward.svg);
+
+}
+#back{
+    background-image: url(../img/moves/backward.svg);
+
+}
+#left{
+    background-image: url(../img/moves/left.svg);
+
+}
+#right{
+    background-image: url(../img/moves/right.svg);
+
+}
+#go{
+    background-image: url(../img/moves/go.svg);
+}
+
+
+@media (min-width: 820px){
+    .directions{
+        width: 30%;
+    }
+    .dir-button{
+        --size: 9vw;
+    }
+    .go-button{
+        --size: 8vw;
+    }
+
+}
+
+@media (orientation: landscape) {
+    .directions{
+        width: 90%;
+        height: 40%;
+    }
+
+    .directions div{
+        width: 100%;
+        height: 30%;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+    
+    .dir-button{
+        --size: 12vh;
+        width: var(--size);
+        height: var(--size);
+    }
+    
+    .go-button{
+        --size: 12vh;
+        width: var(--size);
+        height:var(--size);
+    }
+
+    @media (min-height: 820px){
+        .directions{
+            width: 90%;
+            height: 35%;
+        }
+        .dir-button{
+            --size: 10vh;
+        }
+    }
+    
+}

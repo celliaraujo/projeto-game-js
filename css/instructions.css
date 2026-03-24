@@ -1,0 +1,49 @@
+.instructions-container{
+    width: 85vw;
+    height: 40%; 
+}
+
+.instructions{
+    width: 100%;
+    height: 100%;
+    background-color: white;
+    border-radius: 10px;
+    border: solid;
+    border-width: 2px;
+    border-color: rgb(16, 127, 201);
+    margin: auto;
+    text-align: center;
+    text-transform: uppercase;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-size: 0.8rem;
+}
+
+#objective-txt{
+    font-size: 1.2rem;
+}
+
+@media (min-width: 820px){
+    .instructions-container{
+        width: 75%;
+    }
+    .instructions{
+        font-size: 1.5em;
+    }
+    #objective-txt{
+        font-size: 2rem;
+    }
+}
+
+@media (orientation: landscape){
+    .instructions-container{
+        width: 90%;
+        height: 40%; 
+    }
+    @media (min-height: 820px){
+        .instructions-container{
+            height: 30%; 
+        }
+    }
+}

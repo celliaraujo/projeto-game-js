@@ -1,0 +1,16 @@
+.player{
+    width: 20%;
+    height: 20%;
+    position: absolute;
+    z-index: 1;
+    background-image: url('../img/player.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    /* left: 151px; offsetLeft + clientLeft */
+    /* top: 2 offsetTop + clientTop */
+}
+
+.transition{
+    transition: all 1s;
+}
